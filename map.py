@@ -71,7 +71,8 @@ class Map:
                     else:
                         self.error_exit("wrong line text", i)
         except FileNotFoundError:
-            self.error_exit("wrong path")
+            print("[ERROR]: wrong path")
+            exit()
         if len(self.lst_hub) < 2 or len(self.lst_conn) == 0:
             self.error_exit("not enough parameters")
 
